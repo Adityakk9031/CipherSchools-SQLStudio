@@ -313,7 +313,7 @@ GROQ_API_KEY=your_groq_api_key
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/mayank1327/ciphersqlstudio.git
+git clone 
 cd ciphersqlstudio/backend
 
 # 2. Install dependencies
@@ -433,10 +433,6 @@ React state update → ResultsPanel re-renders with table
 
 ---
 
-## Author
 
-**Mayank Mehta**
-- GitHub: [@mayank1327](https://github.com/mayank1327)
-- Email: mayankmehta1327@gmail.com
 
 
